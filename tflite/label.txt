@@ -1,0 +1,4 @@
+buildings
+forest
+glacier
+street
